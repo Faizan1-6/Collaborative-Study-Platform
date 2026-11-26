@@ -41,7 +41,7 @@ export default defineConfig(({ mode }) => {
   }
 
   return {
-    base: '/Collaborative-Study-Platform/',
+    base: '/',
     plugins: [react()],
     server: {
       proxy: {
