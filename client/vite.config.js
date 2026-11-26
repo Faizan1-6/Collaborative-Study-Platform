@@ -41,7 +41,9 @@ export default defineConfig(({ mode }) => {
   }
 
   return {
-    base: '/',
+    base: mode === 'production' && process.env.GITHUB_PAGES === 'true'
+  ? '/Collaborative-Study-Platform/'
+  : '/',
     plugins: [react()],
     server: {
       proxy: {
